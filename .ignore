@@ -1,0 +1,14 @@
+# Human-managed prompts
+
+/docs/prompts/
+
+# Generated directories
+
+.venv/
+**pycache**/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+htmlcov/
